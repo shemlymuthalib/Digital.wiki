@@ -1,9 +1,10 @@
   [my website](https://shemlymuthalib.com/)
      
-                                     # TRADITIONAL MARKETING VS DIGITAL MARKETING
+                                          # TRADITIONAL MARKETING VS DIGITAL MARKETING
 
-              The strategic process of recognizing, predicting, and meeting consumer needs and desires through interaction and exchange is known as marketing. To accomplish business goals, it entails adding value for clients and fostering enduring bonds. Mainly there are two types of marketing, Traditional marketing and Digital Marketing.
-            Traditional marketing relies on offline channels to reach people and includes techniques like print ads, TV commercials, and direct mail. On the other hand, Digital Marketing takes advantage of online channels like social media, email, and search engines to communicate with specific audiences using quantifiable and interactive tactics, mirroring the current global trend of digital media consumption.
+      The strategic process of recognizing, predicting, and meeting consumer needs and desires through interaction and exchange is known as marketing. To accomplish business goals, it entails adding value for clients and fostering enduring bonds. Mainly there are two types of marketing, Traditional marketing and Digital Marketing.
+     Traditional marketing relies on offline channels to reach people and includes techniques like print ads, TV commercials, and direct mail. On the other hand, Digital Marketing takes advantage of online channels like social media, email, and search engines to communicate with specific audiences using quantifiable and interactive tactics, mirroring the current global trend of digital media consumption.
+
 
                                             ## **DEEP INTO TRADITIONAL MARKETING**
 
